@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gift Hub</title>
+</head>
+<body>
+
+  <h1>Gift Hub</h1>
+
+  <div>
+    <p>Birthday Gift Box</p>
+    <button onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <p id="cart">0 items in cart</p>
+
+  <script>
+    let count = 0;
+
+    function addToCart() {
+      count++;
+      document.getElementById("cart").innerText = count + " items in cart";
+    }
+  </script>
+
+</body>
+</html>
